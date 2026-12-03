@@ -2,6 +2,8 @@ import { useEffect } from 'react';
 import { Header, Hero, Main, Contact, Footer } from './components/index2.jsx';
 import { useState } from 'react';
 
+//jhljkl
+
 function App() {
 
   const [showScrollBTN, setshowScrollBTN] = useState(false); // Moved before useEffect
